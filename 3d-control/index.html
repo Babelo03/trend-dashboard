@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>3D CONTROL</title>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="3D CONTROL">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="neon">
+    <header>
+        <div class="logo">3D<span>CONTROL</span></div>
+        <div class="header-right"><select id="themePicker">
+                <option value="neon">🎨 Neon</option>
+                <option value="blue">💙 Blu Pro</option>
+                <option value="orange">🧡 Orange</option>
+                <option value="light">🤍 Chiaro</option>
+            </select>
+            <div class="live"><span class="dot"></span> LIVE • <span id="clock">--:--</span></div>
+        </div>
+    </header>
+    <main>
+        <section class="kpi">
+            <div class="card"><small>In analisi</small><b id="kpiTotal">0</b></div>
+            <div class="card"><small>Approvati</small><b id="kpiApproved">0</b></div>
+            <div class="card"><small>In pipeline</small><b id="kpiPipeline">0</b></div>
+            <div class="card"><small>Pubblicati</small><b id="kpiPublished">0</b></div>
+        </section>
+        <h2>🔥 Analisi Live - Decidi tu</h2>
+        <p class="subtitle">Analisi sempre attiva. Approva se ti interessa, scarta e te ne propongo un altro.</p>
+        <div id="grid" class="grid"></div>
+        <section class="feed"><b>📡 Feed Analisi</b>
+            <div id="feed"></div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>
